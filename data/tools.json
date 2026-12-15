@@ -1,7 +1,7 @@
 {
   "keyword": "heygen alternatives",
   "title": "HeyGen Alternatives: 7 AI Avatar Video Tools Ranked by API (2026)",
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-15",
   "capabilityChecks": [
     {
       "key": "publicApi",
@@ -108,10 +108,10 @@
       },
       "live": {
         "stars": 5,
-        "lastPush": "2026-11-20T01:19:09Z",
-        "latestRelease": "v9.0.0",
-        "latestReleaseDate": "2026-11-17",
-        "checkedAt": "2026-11-30"
+        "lastPush": "2026-12-12T16:48:29Z",
+        "latestRelease": "v10.0.0",
+        "latestReleaseDate": "2026-12-05",
+        "checkedAt": "2026-12-15"
       }
     },
     {
